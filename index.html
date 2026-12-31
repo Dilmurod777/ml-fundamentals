@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ML fundamentals · 25 papers, six projects</title>
+<meta name="description" content="Twenty-five papers in six stages, one small project per stage: classical ML, neural networks, sequences, generative models, reinforcement learning and the modern LLM stack.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="index">
+
+<header class="top">
+  <div class="top-in">
+    <span class="brand"><b>ML fundamentals</b> / 25 papers</span>
+    <span class="top-sub">6 stages · 6 projects · public data only</span>
+  </div>
+</header>
+
+<main class="shell" style="grid-template-columns:1fr">
+  <div class="hero">
+    <div class="kicker">A reading track, not a course</div>
+    <h1>Twenty-five papers, <em>six projects.</em></h1>
+    <p class="lede">The foundations under applied LLM work: classical ML, training, sequences, generative models, reinforcement learning and the modern serving stack. Each stage pairs a handful of papers with one small project on public data.</p>
+    <div class="hero-meta">
+      <span>25 core papers</span>
+      <span>6 stages</span>
+      <span>6 projects</span>
+      <span>public data only</span>
+    </div>
+  </div>
+
+  <section class="sec" id="stages" style="margin-top:36px">
+    <div class="sec-head"><span class="sec-num">00</span><h2>The six stages</h2></div>
+    <p>The papers, reasons and project descriptions are in <a href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/reading-list.md">reading-list.md</a>. Stage status is in <a href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/status.md">status.md</a>; dataset sizes and licences are in <a href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/datasets.md">datasets.md</a>.</p>
+
+    <div class="tracks">
+
+      <a class="track-card" href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/reading-list.md#stage-1-learning-from-data">
+        <div class="no">01</div>
+        <div>
+          <h3>Learning from data <span class="pill">not started</span></h3>
+          <p>Where generalization comes from: bias and variance, margins, ensembles, latent variables.</p>
+          <div class="chapters">Geman 1992 · Cortes &amp; Vapnik 1995 · Breiman 2001 · Friedman 2001 · Blei 2003</div>
+          <span class="pct">Project: logistic regression and a tree ensemble from scratch</span>
+        </div>
+      </a>
+
+      <a class="track-card" href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/reading-list.md#stage-2-neural-networks-and-training">
+        <div class="no">02</div>
+        <div>
+          <h3>Neural networks and training <span class="pill">not started</span></h3>
+          <p>Backpropagation, the convolution stack, residual connections, adaptive optimizers.</p>
+          <div class="chapters">Rumelhart 1986 · LeCun 1998 · Krizhevsky 2012 · He 2016 · Kingma &amp; Ba 2015</div>
+          <span class="pct">Project: a NumPy MLP and a ResNet block in PyTorch</span>
+        </div>
+      </a>
+
+      <a class="track-card" href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/reading-list.md#stage-3-sequences-and-attention">
+        <div class="no">03</div>
+        <div>
+          <h3>Sequences and attention <span class="pill">not started</span></h3>
+          <p>From gated recurrence to scaled dot-product attention and in-context learning.</p>
+          <div class="chapters">Hochreiter &amp; Schmidhuber 1997 · Bahdanau 2015 · Vaswani 2017 · Devlin 2019 · Brown 2020</div>
+          <span class="pct">Project: a character-level transformer from scratch</span>
+        </div>
+      </a>
+
+      <a class="track-card" href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/reading-list.md#stage-4-generative-models">
+        <div class="no">04</div>
+        <div>
+          <h3>Generative models <span class="pill">not started</span></h3>
+          <p>The ELBO, the minimax game and the denoising objective.</p>
+          <div class="chapters">Kingma &amp; Welling 2014 · Goodfellow 2014 · Ho 2020</div>
+          <span class="pct">Project: a VAE on MNIST and a tiny DDPM</span>
+        </div>
+      </a>
+
+      <a class="track-card" href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/reading-list.md#stage-5-reinforcement-learning-and-alignment">
+        <div class="no">05</div>
+        <div>
+          <h3>Reinforcement learning and alignment <span class="pill">not started</span></h3>
+          <p>Temporal-difference learning, clipped policy updates and preference fine-tuning.</p>
+          <div class="chapters">Watkins &amp; Dayan 1992 · Schulman 2017 · Ouyang 2022</div>
+          <span class="pct">Project: Q-learning on FrozenLake; PPO on CartPole</span>
+        </div>
+      </a>
+
+      <a class="track-card" href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/reading-list.md#stage-6-modern-llm-stack">
+        <div class="no">06</div>
+        <div>
+          <h3>Modern LLM stack <span class="pill">not started</span></h3>
+          <p>Scaling laws, compute-optimal training, low-rank adapters and paged KV cache.</p>
+          <div class="chapters">Kaplan 2020 · Hoffmann 2022 · Hu 2021 · Kwon 2023</div>
+          <span class="pct">Project: scaling-law fit, LoRA from scratch, KV-cache benchmark</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <section class="sec" id="status">
+    <div class="sec-head"><span class="sec-num">01</span><h2>Status and implementation</h2></div>
+    <p>Stage status and the implementation record. No stage is implemented yet. When one is finished, its write-up and main snippet go in <code>implementations/</code> and this table links to it.</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Stage</th><th>Project</th><th>Status</th><th>Implementation</th></tr>
+        <tr><td class="mono">01</td><td>Logistic regression, a tree ensemble, bias-variance curves</td><td><span class="pill">not started</span></td><td>None yet</td></tr>
+        <tr><td class="mono">02</td><td>NumPy MLP; ResNet block in PyTorch</td><td><span class="pill">not started</span></td><td>None yet</td></tr>
+        <tr><td class="mono">03</td><td>Character-level transformer from scratch</td><td><span class="pill">not started</span></td><td>None yet</td></tr>
+        <tr><td class="mono">04</td><td>VAE on MNIST; tiny DDPM</td><td><span class="pill">not started</span></td><td>None yet</td></tr>
+        <tr><td class="mono">05</td><td>Q-learning on FrozenLake; PPO on CartPole</td><td><span class="pill">not started</span></td><td>None yet</td></tr>
+        <tr><td class="mono">06</td><td>Scaling-law fit; LoRA from scratch; KV-cache benchmark</td><td><span class="pill">not started</span></td><td>None yet</td></tr>
+      </table>
+    </div>
+    <div class="why">
+      <b>What an implementation page will hold</b>
+      <p>The run command, the measured result, and the main code snippet with the line that carries the idea.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="data">
+    <div class="sec-head"><span class="sec-num">02</span><h2>Public data</h2></div>
+    <p>Every project runs on public or generated data. No account, no gated source. The required path is about 741 MB, all of it stage 2 and stage 6.</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Stage</th><th>Data</th><th class="num">Size</th></tr>
+        <tr><td class="mono">01</td><td>scikit-learn tabular data; synthetic polynomial</td><td class="num">bundled</td></tr>
+        <tr><td class="mono">02</td><td>MNIST; CIFAR-10</td><td class="num">11.6 MB; 170.5 MB</td></tr>
+        <tr><td class="mono">03</td><td>tiny Shakespeare</td><td class="num">1.1 MB</td></tr>
+        <tr><td class="mono">04</td><td>MNIST (reuse); synthetic 2D mixture</td><td class="num">reuse; none</td></tr>
+        <tr><td class="mono">05</td><td>Gymnasium FrozenLake-v1; CartPole-v1</td><td class="num">none</td></tr>
+        <tr><td class="mono">06</td><td>WikiText-103 raw; SmolLM2-135M</td><td class="num">301 MB; 257 MB</td></tr>
+      </table>
+    </div>
+    <p class="small">Sizes, licences and alternative sources: <a href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/datasets.md">datasets.md</a>.</p>
+  </section>
+
+  <section class="sec" id="sources">
+    <div class="sec-head"><span class="sec-num">03</span><h2>Sources and scope</h2></div>
+    <p>25 core papers in six stages, each paired with one small project on public data. The order starts with statistical learning, then the training stack, sequences and attention, generative objectives, reinforcement learning and the modern LLM serving stack.</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>File</th><th>What it is</th></tr>
+        <tr><td class="mono">reading-list.md</td><td>papers, stage projects, supporting readings, electives</td></tr>
+        <tr><td class="mono">status.md</td><td>stage status and implementation notes</td></tr>
+        <tr><td class="mono">datasets.md</td><td>dataset links, sizes, licences and the sufficiency check</td></tr>
+        <tr><td class="mono">STYLE.md</td><td>design tokens and rules for new pages</td></tr>
+      </table>
+    </div>
+    <p class="small">Paper and dataset links checked 2027-01-01. Paper PDFs are not redistributed. MIT licence; paper texts keep their own copyright. <a href="https://github.com/Dilmurod777/ml-fundamentals">Repository</a> · <a href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/STYLE.md">STYLE.md</a> · <a href="https://github.com/Dilmurod777/ml-fundamentals/blob/main/LICENSE">LICENSE</a></p>
+  </section>
+
+</main>
+
+</body>
+</html>
