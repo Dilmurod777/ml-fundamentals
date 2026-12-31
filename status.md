@@ -4,7 +4,7 @@ Updated 2027-01-01.
 
 | Stage | Project | Status | Implementation |
 |---|---|---|---|
-| 1. Learning from data | Logistic regression, a tree ensemble, bias-variance curves | Not started | None yet |
+| 1. Learning from data | Logistic regression, a tree ensemble, bias-variance curves | In progress | [notes and skeleton](implementations/01-learning-from-data/README.md) |
 | 2. Neural networks | NumPy MLP; ResNet block in PyTorch | Not started | None yet |
 | 3. Sequences and attention | Character-level transformer from scratch | Not started | None yet |
 | 4. Generative models | VAE on MNIST; tiny DDPM | Not started | None yet |
@@ -13,9 +13,10 @@ Updated 2027-01-01.
 
 ## Implementation notes
 
-No stage is implemented yet. Published so far: the reading list, the dataset map
-and this page.
+Stage 1 is in progress: first-paper notes and a logistic-regression skeleton
+are in [implementations/01-learning-from-data](implementations/01-learning-from-data/README.md).
+Stages 2 to 6 are not started.
 
-When a stage is finished, its write-up goes in `implementations/` and the table
-above links to it. Each page carries the run command, the measured result, and
-the main code snippet where it earns the space.
+Folders follow [implementations/README.md](implementations/README.md). A
+finished stage page carries the run command, the measured result, and the main
+code snippet where it earns the space.

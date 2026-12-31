@@ -11,7 +11,7 @@ applied LLM work.
 
 | Stage | Papers (first author, year) | Project | Data | Status |
 |---|---|---|---|---|
-| 1. Learning from data | Geman 92, Cortes & Vapnik 95, Breiman 01, Friedman 01, Blei 03 | Logistic regression and a tree ensemble from scratch; bias-variance curves | scikit-learn tabular, synthetic | Not started |
+| 1. Learning from data | Geman 92, Cortes & Vapnik 95, Breiman 01, Friedman 01, Blei 03 | Logistic regression and a tree ensemble from scratch; bias-variance curves | scikit-learn tabular, synthetic | In progress |
 | 2. Neural networks | Rumelhart 86, LeCun 98, Krizhevsky 12, He 16, Kingma & Ba 15 | NumPy MLP with backprop; ResNet block in PyTorch | MNIST, CIFAR-10 | Not started |
 | 3. Sequences and attention | Hochreiter 97, Bahdanau 15, Vaswani 17, Devlin 19, Brown 20 | Character-level transformer from scratch | tiny Shakespeare | Not started |
 | 4. Generative models | Kingma & Welling 14, Goodfellow 14, Ho 20 | VAE on MNIST; a small DDPM | MNIST, synthetic 2D | Not started |
@@ -36,6 +36,7 @@ applied LLM work.
 |---|---|
 | [reading-list.md](reading-list.md) | 25 papers, why each is here, stage projects, supporting readings, electives |
 | [status.md](status.md) | Stage status and implementation notes |
+| [implementations/](implementations/README.md) | Stage notes, skeletons and results (stage 1 in progress) |
 | [datasets.md](datasets.md) | Every dataset, size, licence and access link used by the projects |
 | [Live page](https://dilmurod777.github.io/ml-fundamentals/) | Single-page version; source in `index.html` and `assets/style.css` |
 | [STYLE.md](STYLE.md) | Design tokens and rules for new pages |
